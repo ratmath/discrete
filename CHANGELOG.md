@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Requires Core 0.12: the `@ratmath/core` peer range is now `>=0.12.0` (Core 0.12 returns Integers from `floor`/`ceil`/`trunc`/`round` and rounds half up by default).
 - `genus(g)` (Course Test roadmap, item B9): the genus of a graph by rotation
   systems, block by block, with a lower bound from Euler's formula and the
   girth and the rotation system of the embedding found. Small blocks are
