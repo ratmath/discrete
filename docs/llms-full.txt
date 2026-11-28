@@ -1,6 +1,6 @@
 # @ratmath/discrete 0.3.0: full documentation
 
-> Discrete mathematics for RatMath: counting and enumeration, graphs and graph theory, generating functions and recurrences, games and voting, orders, codes and designs, and exact linear programming. From https://ratmath.com/discrete/, commit 3d6c04c. Each page ends with a runnable example; in it, PRINT(...) prints.
+> Discrete mathematics for RatMath: counting and enumeration, graphs and graph theory, generating functions and recurrences, games and voting, orders, codes and designs, and exact linear programming. From https://ratmath.com/discrete/, commit 94d099a. Each page ends with a runnable example; in it, PRINT(...) prints.
 
 
 ---
