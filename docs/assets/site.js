@@ -1,8 +1,8 @@
 // Shared page furniture for the discrete docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./discrete.js?v=bb3c2dbccc";
-import { mountRunboxes } from "./runbox.js?v=bb3c2dbccc";
+import * as A from "./discrete.js?v=f68f05e2a9";
+import { mountRunboxes } from "./runbox.js?v=f68f05e2a9";
 
 export { A };
 

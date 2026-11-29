@@ -2,7 +2,7 @@
 
 > Discrete mathematics for RatMath: counting and enumeration, graphs and graph theory, generating functions and recurrences, games and voting, orders, codes and designs, and exact linear programming. Part of the RatMath Shelf; numbers come from @ratmath/core (a peer dependency). ESM: `import * as discrete from "@ratmath/discrete"`.
 
-Built from 0.3.0, commit 3d6c04c plus uncommitted changes. `file:line` is relative to the package root (also node_modules/@ratmath/discrete/); on GitHub: https://github.com/ratmath/discrete/blob/3d6c04c/<file>#L<line>. Docs pages are under https://ratmath.com/discrete/. Full types: index.d.ts.
+Built from 0.3.0, commit 43e7082. `file:line` is relative to the package root (also node_modules/@ratmath/discrete/); on GitHub: https://github.com/ratmath/discrete/blob/43e7082/<file>#L<line>. Docs pages are under https://ratmath.com/discrete/. Full types: index.d.ts.
 
 Types: `type Whole = number | bigint | string`; `type FractionLike = number | bigint | string | Rational`; `type Items<T> = number | readonly T[]`; `type Vertex = number | bigint | string`; `type WeightLike = number | bigint | string | Rational`; `type ConstraintSense = "<=" | ">=" | "=" | "≤" | "≥" | "=="`; `type Coefficients = FractionLike[] | Record<string, FractionLike>`; `type SeriesLike = PowerSeries | FractionLike | FractionLike[] | ((n: number) => FractionLike)`; `type GameLike = Game | FractionLike`; `type GameTree = { payoff: Record<string, FractionLike> } | { player: string; moves: Record<string, GameTree> }`; `type Ballot = string[] | { ranking: string[]; count: Whole }`; `type ApportionMethod = "hamilton" | "jefferson" | "webster" | "adams" | "huntington-hill"`
 

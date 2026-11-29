@@ -9,7 +9,7 @@
         "@ratmath/logic": "^0.2.0",
       },
       "devDependencies": {
-        "@ratmath/core": "^0.12.0",
+        "@ratmath/core": "^0.12.1",
         "katex": "0.19.1",
       },
       "peerDependencies": {
@@ -42,7 +42,7 @@
   "packages": {
     "@ratmath/algebraic": ["@ratmath/algebraic@workspace:vendor/algebraic"],
 
-    "@ratmath/core": ["@ratmath/core@0.12.0", "", {}, "sha512-OawO/pKtirVhq4/id9UuX+XFz98Ud2UdkJaaW8MTQSg6bHUycd4Wl59ChEDgczqVcVhxyGY/me4F1gnLpaprWw=="],
+    "@ratmath/core": ["@ratmath/core@0.12.1", "", {}, "sha512-DJRosvZvE4w20t2llU6inC9Rsbyxj3l0GEOCr3BFJyqEJU2tAWx6MLU/DEtcTaWFBKoFTw1+5QeoGAAZRlc0Qg=="],
 
     "@ratmath/logic": ["@ratmath/logic@workspace:vendor/logic"],
 
